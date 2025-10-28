@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learnly - Smarter Learning for Modern Minds</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="logo">Learn<span>ly</span></div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  
+  <section class="hero" id="home">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Empower Your <span>Mind</span></h1>
+      <p>Learn new skills the modern way — smart, simple, and personalized for you.</p>
+      <button class="btn">Get Started</button>
+    </div>
+  </section>
+
+
+<!-- Features Section -->
+<section class="features" id="features">
+  <div class="container">
+    <h2 class="section-title">Why Choose <span>Learnly</span></h2>
+    <p class="section-subtitle">
+      Learnly helps you master new skills faster with short, goal-driven lessons designed for modern learners.
+    </p>
+
+    <div class="features-grid">
+      <!-- Card 1 -->
+      <div class="feature-card">
+        <div class="icon">
+          <img src="image/learniong.jpg" alt="Goal-Based Learning">
+        </div>
+        <h3>Goal-Based Learning</h3>
+        <p>
+          Set personal learning targets and achieve them step-by-step through guided progress tracking.
+        </p>
+        <button class="btn-outline">Learn More</button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="feature-card">
+        <div class="icon">
+          <img src="image/micro.jpg" alt="Micro Lessons">
+        </div>
+        <h3>Micro Lessons</h3>
+        <p>
+          Grasp new concepts in 5 minutes or less with focused, bite-sized lessons that fit your schedule.
+        </p>
+        <button class="btn-outline">Learn More</button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="feature-card">
+        <div class="icon">
+          <img src="image/smart.jpg" alt="Smart Insights">
+        </div>
+        <h3>Smart Insights</h3>
+        <p>
+          Use AI-powered insights to measure your progress and discover smarter ways to improve your skills.
+        </p>
+        <button class="btn-outline">Learn More</button>
+      </div>
+    </div>
+
+    
+    <div class="section-btn">
+      <button class="btn-more" id="features-more">More</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="about" id="about">
+  <div class="container about-container">
+    <div class="about-image">
+      <div class="image-frame">
+        <img src="image/about.jpg" alt="About Learnly">
+      </div>
+    </div>
+
+    <div class="about-content" data-animate="fade-up">
+      <h2>Our <span>Mission</span></h2>
+      <div class="underline"></div>
+      <p>
+        At Learnly, we believe in empowering learners to unlock their full potential.  
+        Our mission is to transform traditional education into a personalized experience — 
+        driven by curiosity, powered by technology, and built for real-world impact.
+      </p>
+      <p>
+        Every lesson, tool, and challenge we design is aimed at helping you grow faster, smarter, and with confidence.  
+        Learning isn’t just about information — it’s about transformation.
+      </p>
+      <button class="btn-primary">Learn More</button>
+    </div>
+  </div>
+</section>
+
+<!-- Impact Section -->
+<section class="impact" id="impact">
+  <div class="container impact-container" data-animate="fade-up">
+    <h2 class="section-title">Our <span>Impact</span></h2>
+    <p class="section-subtitle">
+      Trusted by thousands of learners and professionals worldwide — Learnly continues to redefine modern learning.
+    </p>
+
+    <div class="impact-grid">
+      <div class="impact-card">
+        <div class="icon-circle">
+          <img src="/image/learner1.jpg" alt="Learners">
+        </div>
+        <h3><span class="count" data-target="50000">0</span>+</h3>
+        <p>Active Learners</p>
+      </div>
+
+      <div class="impact-card">
+        <div class="icon-circle">
+          <img src="images/course.png" alt="Courses">
+        </div>
+        <h3><span class="count" data-target="1200">0</span>+</h3>
+        <p>Courses Completed</p>
+      </div>
+
+      <div class="impact-card">
+        <div class="icon-circle">
+          <img src="/image/bk1.jpg" alt="Feedback">
+        </div>
+        <h3><span class="count" data-target="98">0</span>%</h3>
+        <p>Positive Feedback</p>
+      </div>
+
+      <div class="impact-card">
+        <div class="icon-circle">
+          <img src="images/globe.png" alt="Countries">
+        </div>
+        <h3><span class="count" data-target="35">0</span>+</h3>
+        <p>Countries Reached</p>
+      </div>
+    </div>
+
+    <button class="btn-gradient">Join the Movement</button>
+  </div>
+</section>
+
+
+<section id="courses" class="courses-section">
+  <div class="container">
+    <h2 class="section-title">Our Popular Courses</h2>
+    <p class="section-subtitle">Upgrade your skills with curated programs designed for success.</p>
+
+    <div class="courses-grid">
+      <!-- Visible Courses -->
+      <div class="course-card" data-animate>
+        <img src="image/web.jpg" alt="Web Development" />
+        <div class="course-content">
+          <h3>Web Development</h3>
+          <p>Master HTML, CSS, and JavaScript to build modern, responsive websites.</p>
+          <a href="#" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <div class="course-card" data-animate>
+        <img src="image/ui ux.jpg" alt="UI/UX Design" />
+        <div class="course-content">
+          <h3>UI/UX Design</h3>
+          <p>Design intuitive user experiences and beautiful interfaces with modern tools.</p>
+          <a href="#" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <div class="course-card" data-animate>
+        <img src="image/digital m.jpg" alt="Digital Marketing" />
+        <div class="course-content">
+          <h3>Digital Marketing</h3>
+          <p>Boost your brand visibility and engagement with proven digital marketing strategies.</p>
+          <a href="#" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      
+      <div class="course-card hidden" data-animate>
+        <img src="image/data.jpg" alt=" Science" />
+        <div class="course-content">
+          <h3>Data Science</h3>
+          <p>Analyze data effectively and build predictive models using Python and ML tools.</p>
+          <a href="#" class="btn">Learn More</a>
+        </div>
+      </div>
+
+      <div class="course-card hidden" data-animate>
+        <img src="image/app.jpg" alt="Mobile App Development" />
+        <div class="course-content">
+          <h3>Mobile App Development</h3>
+          <p>Create fast, modern mobile apps with Flutter, React Native, or native SDKs.</p>
+          <a href="#" class="btn">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="show-more">
+      <button id="showMoreBtn" class="btn btn-secondary">Show More Courses</button>
+    </div>
+  </div>
+</section>
+
+
+<section id="blog" class="blog-section">
+  <div class="container">
+    <h2 class="section-title">Latest from Our Blog</h2>
+    <p class="section-subtitle">Stay updated with insights, trends, and guides to boost your learning journey.</p>
+
+    <div class="blog-grid">
+      <div class="blog-card" data-animate>
+        <img src="image/font2.jpg" alt="Blog post image" />
+        <div class="blog-content">
+          <h3>Top 5 Frontend Skills to Learn in 2025</h3>
+          <p>Stay ahead of the curve with the latest technologies and frameworks shaping web development.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+
+      <div class="blog-card" data-animate>
+        <img src="image/port2.jpg" alt="Blog post image" />
+        <div class="blog-content">
+          <h3>How to Build a Strong Portfolio as a Beginner</h3>
+          <p>Showcase your skills effectively and attract opportunities with a professional online presence.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+
+      <div class="blog-card" data-animate>
+        <img src="image/ux.jpg" alt="Blog post image" />
+        <div class="blog-content">
+          <h3>UI/UX Trends That Define Modern Design</h3>
+          <p>Explore the key design principles and aesthetic trends shaping user experiences today.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="view-all">
+      <button id="viewAllBtn" class="btn btn-secondary">View All Posts</button>
+    </div>
+  </div>
+</section>
+<section class="newsletter">
+  <div class="container newsletter-container" data-animate>
+    <div class="newsletter-card">
+      <h2>Join Our Learning Community</h2>
+      <p>Get the latest courses, insights, and tips delivered directly to your inbox. Stay ahead with Learnly!</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+    <h2 class="section-title">What Our Students Say</h2>
+    <p class="section-subtitle">Hear from learners who have transformed their skills with Learnly.</p>
+
+    <div class="testimonials-grid">
+      <!-- Visible Testimonials -->
+      <div class="testimonial-card" data-animate>
+        <img src="image/student1.jpg" alt="Student Photo">
+        <h3>Jane Doe</h3>
+        <p>"Learnly helped me level up my skills and land my dream job. The courses are practical and engaging!"</p>
+      </div>
+
+      <div class="testimonial-card" data-animate>
+        <img src="image/student2.jpg" alt="Student Photo">
+        <h3>Mark Smith</h3>
+        <p>"The instructors are amazing! The platform is modern and easy to navigate. Highly recommend."</p>
+      </div>
+
+      <div class="testimonial-card" data-animate>
+        <img src="image/2.jpg" alt="Student Photo">
+        <h3>Blessing Obi</h3>
+        <p>"I love how Learnly keeps the content up-to-date. The skills I learned boosted my confidence immensely."</p>
+      </div>
+
+      <!-- Hidden Testimonials -->
+      <div class="testimonial-card hidden" data-animate>
+        <img src="image/student 4.jpg" alt="Student Photo">
+        <h3>Michael Brown</h3>
+        <p>"A well-structured learning platform. Courses are easy to follow and very practical."</p>
+      </div>
+
+      <div class="testimonial-card hidden" data-animate>
+        <img src="image/st.jpg" alt="Student Photo">
+        <h3>Sarah Lee</h3>
+        <p>"Learnly changed the way I approach learning. Highly interactive and modern content!"</p>
+      </div>
+    </div>
+
+    <!-- Show More Button -->
+    <div class="show-more">
+      <button id="showMoreTestimonials" class="btn btn-secondary">Show More Testimonials</button>
+    </div>
+  </div>
+</section>
+
+
+<section id="cta" class="cta-section">
+  <div class="container cta-container" data-animate>
+    <h2>Ready to Transform Your Skills?</h2>
+    <p>Join thousands of learners and take your knowledge to the next level with Learnly.</p>
+    <a href="#courses" class="btn btn-primary">Get Started</a>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="container contact-container" data-animate>
+    <h2>Contact Us</h2>
+    <p>Have questions? Reach out to us and we’ll get back to you as soon as possible.</p>
+
+    <div class="contact-grid">
+      
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+
+      
+      <div class="contact-info">
+        <div class="info-item">
+          <h3>Email</h3>
+          <p>support@learnly.com</p>
+        </div>
+        <div class="info-item">
+          <h3>Phone</h3>
+          <p>+234 800 123 4567</p>
+        </div>
+        <div class="info-item">
+          <h3>Address</h3>
+          <p>123 Learnly Street, Uyo, Nigeria</p>
+        </div>
+
+        
+        <div class="social-icons">
+          <a href="#"><img src="image/facebook.jpg" alt="Facebook"></a>
+          <a href="#"><img src="image/twitter.jpg" alt="Twitter"></a>
+          <a href="#"><img src="image/lin.jpg" alt="LinkedIn"></a>
+          <a href="#"><img src="image/ig.jpg" alt="Instagram"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="creative" class="creative-section" data-animate>
+  <div class="container creative-container">
+    <h2>Boost Your Learning Experience</h2>
+    <p>Discover interactive courses, modern tools, and insights designed to take your skills to the next level.</p>
+    <a href="#courses" class="btn btn-primary">Explore Courses</a>
+
+    
+    <div class="creative-icons">
+      <div class="icon-circle circle1"></div>
+      <div class="icon-circle circle2"></div>
+      <div class="icon-circle circle3"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-container">
+    <!-- Footer Links -->
+    <div class="footer-links">
+      <div class="footer-section">
+        <h3>Learnly</h3>
+        <p>Empowering learners to achieve their goals with modern and interactive courses.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#creative">Creative</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>Email: support@learnly.com</p>
+        <p>Phone: +234 800 123 4567</p>
+        <div class="footer-social">
+          <a href="#"><img src="image/facebook.jpg" alt="Facebook"></a>
+          <a href="#"><img src="image/twitter.jpg" alt="Twitter"></a>
+          <a href="#"><img src="image/lin.jpg" alt="LinkedIn"></a>
+          <a href="#"><img src="image/ig.jpg" alt="Instagram"></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>© 2025 Learnly. Designed by David Akpan.</p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
